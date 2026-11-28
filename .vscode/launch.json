@@ -1,0 +1,222 @@
+
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Polymorphism",
+            "request": "launch",
+            "mainClass": "Polymorphism",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "overriding2",
+            "request": "launch",
+            "mainClass": "overriding2",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "overriding",
+            "request": "launch",
+            "mainClass": "overriding",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "superkeyword",
+            "request": "launch",
+            "mainClass": "superkeyword",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "demo",
+            "request": "launch",
+            "mainClass": "demo",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "inheritance",
+            "request": "launch",
+            "mainClass": "inheritance",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "BookDemo",
+            "request": "launch",
+            "mainClass": "BookDemo",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "CalculatorDemo",
+            "request": "launch",
+            "mainClass": "CalculatorDemo",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "rectangle",
+            "request": "launch",
+            "mainClass": "rectangle",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "EmployeeDemo",
+            "request": "launch",
+            "mainClass": "EmployeeDemo",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "studentclass",
+            "request": "launch",
+            "mainClass": "studentclass",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "BankDemo",
+            "request": "launch",
+            "mainClass": "BankDemo",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "overloading",
+            "request": "launch",
+            "mainClass": "overloading",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "Addition",
+            "request": "launch",
+            "mainClass": "Addition",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "encapsulation",
+            "request": "launch",
+            "mainClass": "encapsulation",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "sumnaturalnumber",
+            "request": "launch",
+            "mainClass": "sumnaturalnumber",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "simplemenu",
+            "request": "launch",
+            "mainClass": "simplemenu",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "gradecalculator",
+            "request": "launch",
+            "mainClass": "gradecalculator",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "posneg",
+            "request": "launch",
+            "mainClass": "posneg",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "countvowels",
+            "request": "launch",
+            "mainClass": "countvowels",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "Multiplicationtable",
+            "request": "launch",
+            "mainClass": "Multiplicationtable",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "string",
+            "request": "launch",
+            "mainClass": "string",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "arraycal",
+            "request": "launch",
+            "mainClass": "arraycal",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "array",
+            "request": "launch",
+            "mainClass": "array",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "StarPatter",
+            "request": "launch",
+            "mainClass": "StarPatter",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "breakcontinue",
+            "request": "launch",
+            "mainClass": "breakcontinue",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "evenoddloop",
+            "request": "launch",
+            "mainClass": "evenoddloop",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "whileloop",
+            "request": "launch",
+            "mainClass": "whileloop",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "forloop",
+            "request": "launch",
+            "mainClass": "forloop",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "Days",
+            "request": "launch",
+            "mainClass": "Days",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "Launch Java App",
+            "request": "launch",
+            "mainClass": "EvenOdd"
+        }
+    ]
+}
