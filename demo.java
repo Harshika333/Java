@@ -1,5 +1,7 @@
+
 public class demo {
     public static void main(String[] args) {
+
         int res = 0;
         demo2 obj = new demo2();
         res = obj.num3;

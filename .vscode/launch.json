@@ -4,6 +4,104 @@
     "configurations": [
         {
             "type": "java",
+            "name": "shapeDemo",
+            "request": "launch",
+            "mainClass": "shapeDemo",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "AgeValidator",
+            "request": "launch",
+            "mainClass": "AgeValidator",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "ParseNumber",
+            "request": "launch",
+            "mainClass": "ParseNumber",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "Exceptionbank",
+            "request": "launch",
+            "mainClass": "Exceptionbank",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "FinallyDemo",
+            "request": "launch",
+            "mainClass": "FinallyDemo",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "MultipleCatchdemo",
+            "request": "launch",
+            "mainClass": "MultipleCatchdemo",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "MultipleCatchDemo",
+            "request": "launch",
+            "mainClass": "MultipleCatchDemo",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "ExceptionDemo",
+            "request": "launch",
+            "mainClass": "ExceptionDemo",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "shape",
+            "request": "launch",
+            "mainClass": "shape",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "StudentResultDemo",
+            "request": "launch",
+            "mainClass": "StudentResultDemo",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "BreakContinue",
+            "request": "launch",
+            "mainClass": "BreakContinue",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "Manager",
+            "request": "launch",
+            "mainClass": "Manager",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "VehicleDemo",
+            "request": "launch",
+            "mainClass": "VehicleDemo",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "personstudentinheritance",
+            "request": "launch",
+            "mainClass": "personstudentinheritance",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
             "name": "Polymorphism",
             "request": "launch",
             "mainClass": "Polymorphism",
