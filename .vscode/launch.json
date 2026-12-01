@@ -4,6 +4,111 @@
     "configurations": [
         {
             "type": "java",
+            "name": "staticandinstance",
+            "request": "launch",
+            "mainClass": "staticandinstance",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "StudentDetails",
+            "request": "launch",
+            "mainClass": "StudentDetails",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "Rollnumberpositive",
+            "request": "launch",
+            "mainClass": "Rollnumberpositive",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "studentdetails",
+            "request": "launch",
+            "mainClass": "studentdetails",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "Student12",
+            "request": "launch",
+            "mainClass": "Student12",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "ScannerHasNextValidation",
+            "request": "launch",
+            "mainClass": "ScannerHasNextValidation",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "HashMapNotes",
+            "request": "launch",
+            "mainClass": "HashMapNotes",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "ScannerAllDataTypes",
+            "request": "launch",
+            "mainClass": "ScannerAllDataTypes",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "UserInputDemo",
+            "request": "launch",
+            "mainClass": "UserInputDemo",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "HashSetNotes",
+            "request": "launch",
+            "mainClass": "HashSetNotes",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "ArrayListNotes",
+            "request": "launch",
+            "mainClass": "ArrayListNotes",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "SetDemo",
+            "request": "launch",
+            "mainClass": "SetDemo",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "generic",
+            "request": "launch",
+            "mainClass": "generic",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "ExceptionPropagation",
+            "request": "launch",
+            "mainClass": "ExceptionPropagation",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
+            "name": "positivenumberexceptionhandling",
+            "request": "launch",
+            "mainClass": "positivenumberexceptionhandling",
+            "projectName": "JAVA_afe408d4"
+        },
+        {
+            "type": "java",
             "name": "shapeDemo",
             "request": "launch",
             "mainClass": "shapeDemo",
